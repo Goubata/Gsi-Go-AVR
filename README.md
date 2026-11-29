@@ -45,6 +45,8 @@ fastboot flash system <rom>-a16-gsi-go-gapps.img
 
 See each release note for the changes of a release, and [修正内容.md](修正内容.md) for every modification made to the images (Japanese / English).
 
+> **Note on the LTPO display (1 Hz):** the GSI ROM reports the panel's 1 Hz mode as a 120 Hz refresh rate, but the panel actually runs at 1 Hz, so there is no problem. Even if the refresh rate shows 120 when the phone is left idle, it does not mean 120 Hz is being used — it is actually running at 1 Hz, so there is no need to worry.
+
 ## Notes
 
 - **avr only.** Do not flash on other devices.
@@ -98,6 +100,8 @@ fastboot flash system <ROM名>-a16-gsi-go-gapps.img
 - 輝度カーブと HDR の明るさ、SurfaceFlinger のフレームタイミング、履歴ボタンの反応
 
 リリースごとの変更点は各リリースノートを、イメージに加えた変更の全一覧は [修正内容.md](修正内容.md)（日本語・英語）を見てください。
+
+> **LTPO ディスプレイ（1 Hz）についての注意：** GSI の ROM では、パネルの 1 Hz モードが 120 Hz のリフレッシュレートとして表示されますが、実際には 1 Hz で動いているので問題ありません。放置したときにリフレッシュレートが 120 と表示されても 120 Hz で動いているわけではなく、実際には 1 Hz なので心配はいりません。
 
 ## 注意
 
