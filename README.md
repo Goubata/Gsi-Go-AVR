@@ -1,15 +1,105 @@
 # Gsi-Go AVR
 
-Lenovo Legion Y70 2026 (Motorola「avr」)向けに修正した Android 16 GSI のイメージを配布しています。
+**English** | [日本語](#日本語)
+
+Android 16 GSI images fixed for the **Lenovo Legion Y70 2026** (Motorola codename **avr**), with the stock CN game features (Game Assistant, MAXE, Motorola performance / throttling services from W3WWL36.65-48-7) ported in.
+
+## Base GSIs
+
+Each release has one image per base ROM. All base GSIs are built by **Doze-off** — many thanks.
+
+| ROM | Source |
+|---|---|
+| crDroid | https://github.com/Doze-off/crdroid_gsi_treble |
+| Lunaris | https://github.com/Doze-off/Lunaris-AOSP_gsi |
+| EvolutionX | https://github.com/Doze-off/EvoX_treble |
+| Infinity-X | https://github.com/Doze-off/ProjectInfinity-X_gsi |
+
+Please report problems of the base ROM itself to its author, and problems of the avr fixes here.
+
+## Download
+
+Get the latest release from [Releases](../../releases):
+
+- `<rom>-a16-gsi-go-gapps.img.xz` — the GSI image for that base ROM (xz compressed)
+- `checksums.txt` — SHA-256 of the compressed and decompressed images
+
+## Flashing
+
+Flash from fastbootd:
+
+```
+xz -d <rom>-a16-gsi-go-gapps.img.xz
+fastboot reboot fastboot
+fastboot flash system <rom>-a16-gsi-go-gapps.img
+```
+
+## What is fixed / added (highlights)
+
+- Under-display fingerprint (local HBM, screen-off unlock), lockscreen icon size
+- Game Assistant with game toolbar (screenshot, screen / shadow recording with sound, cleaner, FPS, temperature), MAXE performance modes, per-game refresh rate, new games added automatically
+- Ultra-wide camera, NFC
+- Settings > Battery: **Battery protection** (charge limit 50-95 %) and **Bypass charging** (with a Quick Settings tile)
+- LTPO: the panel drops to 1 Hz when the screen is completely still, normal 24-120 Hz VRR otherwise
+- Brightness curve and HDR boost, SurfaceFlinger frame timing, faster recents button
+
+See each release note for the full list of changes.
+
+## Notes
+
+- **avr only.** Do not flash on other devices.
+- Flash at your own risk.
+
+---
+
+# 日本語
+
+[English](#gsi-go-avr) | **日本語**
+
+**Lenovo Legion Y70 2026**（Motorola のコードネーム **avr**）向けに修正した Android 16 GSI のイメージです。中国版純正（W3WWL36.65-48-7）のゲーム機能（ゲームアシスタント、MAXE、Motorola の性能・スロットリング制御）を移植しています。
+
+## ベースの GSI
+
+リリースごとに、ベース ROM ごとのイメージがあります。ベースの GSI はすべて **Doze-off** さんによるものです。感謝します。
+
+| ROM | 配布元 |
+|---|---|
+| crDroid | https://github.com/Doze-off/crdroid_gsi_treble |
+| Lunaris | https://github.com/Doze-off/Lunaris-AOSP_gsi |
+| EvolutionX | https://github.com/Doze-off/EvoX_treble |
+| Infinity-X | https://github.com/Doze-off/ProjectInfinity-X_gsi |
+
+ベース ROM 自体の不具合は配布元へ、この機種向けの修正の不具合はこちらへお願いします。
 
 ## ダウンロード
 
 [Releases](../../releases) から最新版をダウンロードしてください。
 
-- `a16-gsi-go-gapps.img.xz`：GSI イメージ（xz 圧縮）
-- `checksums.txt`：SHA-256
+- `<ROM名>-a16-gsi-go-gapps.img.xz`：そのベース ROM の GSI イメージ（xz 圧縮）
+- `checksums.txt`：圧縮・展開後のイメージの SHA-256
+
+## 焼き方
+
+fastbootd から焼いてください。
+
+```
+xz -d <ROM名>-a16-gsi-go-gapps.img.xz
+fastboot reboot fastboot
+fastboot flash system <ROM名>-a16-gsi-go-gapps.img
+```
+
+## 主な修正・追加
+
+- 画面内指紋（ローカル HBM、画面オフからの解除）、ロック画面のアイコンの大きさ
+- ゲームアシスタントとゲームツールバー（スクリーンショット、画面録画・シャドウ録画（音声付き）、クリーナー、FPS、温度）、MAXE の性能モード、ゲームごとのリフレッシュレート、新しいゲームの自動追加
+- 広角カメラ、NFC
+- 設定 > 電池：**電池保護**（充電上限 50〜95%）と **バイパス給電**（クイック設定タイル付き）
+- LTPO：画面が完全に止まると 1 Hz、それ以外は 24〜120 Hz の可変リフレッシュ
+- 輝度カーブと HDR の明るさ、SurfaceFlinger のフレームタイミング、履歴ボタンの反応
+
+詳しい変更点は各リリースノートを見てください。
 
 ## 注意
 
-- avr 専用です。他の端末では動きません。
+- **avr 専用です。** 他の端末には焼かないでください。
 - 書き込みは自己責任で行ってください。
