@@ -4,6 +4,9 @@
 
 Android 16 GSI images fixed for the **Lenovo Legion Y70 2026** (Motorola codename **avr**), with the stock CN game features (Game Assistant, MAXE, Motorola performance / throttling services from W3WWL36.65-48-7) ported in.
 
+## PLEASE USE THIS FIRMWARE AS BAES 
+https://mirrors.lolinet.com/firmware/lenomola/2026/avr/official/RETAIL/AVR_RETAIL_16_W3WW36.65-25-3-4_subsidy-DEFAULT_regulatory-DEFAULT_cid50_CFC.xml.zip
+
 ## Base GSIs
 
 Each release has one image per base ROM. All base GSIs are built by **Doze-off** — many thanks.
@@ -59,6 +62,9 @@ See each release note for the changes of a release, and [修正内容.md](修正
 [English](#gsi-go-avr) | **日本語**
 
 **Lenovo Legion Y70 2026**（Motorola のコードネーム **avr**）向けに修正した Android 16 GSI のイメージです。中国版純正（W3WWL36.65-48-7）のゲーム機能（ゲームアシスタント、MAXE、Motorola の性能・スロットリング制御）を移植しています。
+
+## 必ずこのファームウェアを使用してください
+https://mirrors.lolinet.com/firmware/lenomola/2026/avr/official/RETAIL/AVR_RETAIL_16_W3WW36.65-25-3-4_subsidy-DEFAULT_regulatory-DEFAULT_cid50_CFC.xml.zip
 
 ## ベースの GSI
 
