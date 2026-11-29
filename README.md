@@ -6,6 +6,7 @@ Android 16 GSI images fixed for the **Lenovo Legion Y70 2026** (Motorola codenam
 
 ## PLEASE USE THIS FIRMWARE AS BASE 
 https://mirrors.lolinet.com/firmware/lenomola/2026/avr/official/RETAIL/AVR_RETAIL_16_W3WW36.65-25-3-4_subsidy-DEFAULT_regulatory-DEFAULT_cid50_CFC.xml.zip
+※or other Android 16-based firmware
 
 ## Base GSIs
 
@@ -65,6 +66,7 @@ See each release note for the changes of a release, and [修正内容.md](修正
 
 ## 必ずこのファームウェアを使用してください
 https://mirrors.lolinet.com/firmware/lenomola/2026/avr/official/RETAIL/AVR_RETAIL_16_W3WW36.65-25-3-4_subsidy-DEFAULT_regulatory-DEFAULT_cid50_CFC.xml.zip
+※またはAndroid 16 の別のファームウェア
 
 ## ベースの GSI
 
