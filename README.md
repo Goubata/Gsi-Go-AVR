@@ -43,7 +43,7 @@ fastboot flash system <rom>-a16-gsi-go-gapps.img
 - LTPO: the panel drops to 1 Hz when the screen is completely still, normal 24-120 Hz VRR otherwise
 - Brightness curve and HDR boost, SurfaceFlinger frame timing, faster recents button
 
-See each release note for the full list of changes.
+See each release note for the changes of a release, and [修正内容.md](修正内容.md) for every modification made to the images (Japanese / English).
 
 ## Notes
 
@@ -97,7 +97,7 @@ fastboot flash system <ROM名>-a16-gsi-go-gapps.img
 - LTPO：画面が完全に止まると 1 Hz、それ以外は 24〜120 Hz の可変リフレッシュ
 - 輝度カーブと HDR の明るさ、SurfaceFlinger のフレームタイミング、履歴ボタンの反応
 
-詳しい変更点は各リリースノートを見てください。
+リリースごとの変更点は各リリースノートを、イメージに加えた変更の全一覧は [修正内容.md](修正内容.md)（日本語・英語）を見てください。
 
 ## 注意
 
