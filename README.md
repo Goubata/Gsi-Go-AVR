@@ -4,12 +4,6 @@
 
 Android 16 GSI images fixed for the **Lenovo Legion Y70 2026** (Motorola codename **avr**), with the stock CN game features (Game Assistant, MAXE, Motorola performance / throttling services from W3WWL36.65-48-7) ported in.
 
-## PLEASE USE THIS FIRMWARE AS BASE 
-https://mirrors.lolinet.com/firmware/lenomola/2026/avr/official/RETAIL/AVR_RETAIL_16_W3WW36.65-25-3-4_subsidy-DEFAULT_regulatory-DEFAULT_cid50_CFC.xml.zip
-
-※or other Android 16-based firmware.
-This firmware will also work with Android 17 firmware, but some functions may not work depending on the ROM.
-
 ## Base GSIs
 
 Each release has one image per base ROM. All base GSIs are built by **Doze-off** — many thanks.
@@ -48,6 +42,7 @@ fastboot flash system <rom>-a16-gsi-go-gapps.img
 - Settings > Battery: **Battery protection** (charge limit 50-95 %) and **Bypass charging** (with a Quick Settings tile)
 - LTPO: the panel drops to 1 Hz when the screen is completely still, normal 24-120 Hz VRR otherwise
 - Brightness curve and HDR boost, SurfaceFlinger frame timing, faster recents button
+- OLED burn-in protection (Android standard pixel shift of the status bar, navigation bar and AOD / lock screen)
 
 See each release note for the changes of a release, and [修正内容.md](修正内容.md) for every modification made to the images (Japanese / English).
 
@@ -56,6 +51,7 @@ See each release note for the changes of a release, and [修正内容.md](修正
 ## Notes
 
 - **avr only.** Do not flash on other devices.
+- Infinity-X: mobile data does not connect (the SIM is detected). Not in the latest release; the older images are still in earlier releases.
 - Flash at your own risk.
 
 ---
@@ -65,12 +61,6 @@ See each release note for the changes of a release, and [修正内容.md](修正
 [English](#gsi-go-avr) | **日本語**
 
 **Lenovo Legion Y70 2026**（Motorola のコードネーム **avr**）向けに修正した Android 16 GSI のイメージです。中国版純正（W3WWL36.65-48-7）のゲーム機能（ゲームアシスタント、MAXE、Motorola の性能・スロットリング制御）を移植しています。
-
-## 必ずこのファームウェアを使用してください
-https://mirrors.lolinet.com/firmware/lenomola/2026/avr/official/RETAIL/AVR_RETAIL_16_W3WW36.65-25-3-4_subsidy-DEFAULT_regulatory-DEFAULT_cid50_CFC.xml.zip
-
-※またはAndroid 16 の別のファームウェア。
-このファームウェアでなくAndroid 17のファームウェアでも動きますが、ROMによっては一部の機能が動作しない。
 
 ## ベースの GSI
 
@@ -110,6 +100,7 @@ fastboot flash system <ROM名>-a16-gsi-go-gapps.img
 - 設定 > 電池：**電池保護**（充電上限 50〜95%）と **バイパス給電**（クイック設定タイル付き）
 - LTPO：画面が完全に止まると 1 Hz、それ以外は 24〜120 Hz の可変リフレッシュ
 - 輝度カーブと HDR の明るさ、SurfaceFlinger のフレームタイミング、履歴ボタンの反応
+- 有機 EL の焼き付き対策（Android 標準の仕組みで、ステータスバー・ナビゲーションバー・常時表示／ロック画面の表示を少しずつずらす）
 
 リリースごとの変更点は各リリースノートを、イメージに加えた変更の全一覧は [修正内容.md](修正内容.md)（日本語・英語）を見てください。
 
@@ -118,4 +109,5 @@ fastboot flash system <ROM名>-a16-gsi-go-gapps.img
 ## 注意
 
 - **avr 専用です。** 他の端末には焼かないでください。
+- Infinity-X：SIM は認識されますがモバイルデータがつながりません。最新のリリースには入れていません（以前のイメージは過去のリリースにあります）。
 - 書き込みは自己責任で行ってください。
