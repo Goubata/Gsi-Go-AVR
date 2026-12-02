@@ -42,7 +42,7 @@ fastboot flash system <rom>-a16-gsi-go-gapps.img
 - Settings > Battery: **Battery protection** (charge limit 50-95 %) and **Bypass charging** (with a Quick Settings tile)
 - LTPO: the panel drops to 1 Hz when the screen is completely still, normal 24-120 Hz VRR otherwise
 - Brightness curve and HDR boost, SurfaceFlinger frame timing, faster recents button
-- OLED burn-in protection (Android standard pixel shift of the status bar, navigation bar and AOD / lock screen)
+- OLED burn-in protection: the whole status bar, the navigation bar and the lock screen move a few pixels over time (plus the Android standard AOD / lock screen shift)
 
 See each release note for the changes of a release, and [修正内容.md](修正内容.md) for every modification made to the images (Japanese / English).
 
@@ -100,7 +100,7 @@ fastboot flash system <ROM名>-a16-gsi-go-gapps.img
 - 設定 > 電池：**電池保護**（充電上限 50〜95%）と **バイパス給電**（クイック設定タイル付き）
 - LTPO：画面が完全に止まると 1 Hz、それ以外は 24〜120 Hz の可変リフレッシュ
 - 輝度カーブと HDR の明るさ、SurfaceFlinger のフレームタイミング、履歴ボタンの反応
-- 有機 EL の焼き付き対策（Android 標準の仕組みで、ステータスバー・ナビゲーションバー・常時表示／ロック画面の表示を少しずつずらす）
+- 有機 EL の焼き付き対策：ステータスバー全体・ナビゲーションバー・ロック画面を少しずつずらす（Android 標準の常時表示／ロック画面のずらしも有効）
 
 リリースごとの変更点は各リリースノートを、イメージに加えた変更の全一覧は [修正内容.md](修正内容.md)（日本語・英語）を見てください。
 
