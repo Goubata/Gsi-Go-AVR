@@ -43,6 +43,7 @@ fastboot flash system <rom>-a16-gsi-go-gapps.img
 - LTPO: the panel drops to 1 Hz when the screen is completely still, normal 24-120 Hz VRR otherwise
 - Brightness curve and HDR boost, SurfaceFlinger frame timing, faster recents button
 - OLED burn-in protection: the whole status bar, the navigation bar and the lock screen move a few pixels over time (plus the Android standard AOD / lock screen shift)
+- **AVR repair tool** (app list): shows whether every fix is running and repairs the usual problems (game features stopped by the start guard, display settings left off), no root
 
 See each release note for the changes of a release, and [修正内容.md](修正内容.md) for every modification made to the images (Japanese / English).
 
@@ -101,6 +102,7 @@ fastboot flash system <ROM名>-a16-gsi-go-gapps.img
 - LTPO：画面が完全に止まると 1 Hz、それ以外は 24〜120 Hz の可変リフレッシュ
 - 輝度カーブと HDR の明るさ、SurfaceFlinger のフレームタイミング、履歴ボタンの反応
 - 有機 EL の焼き付き対策：ステータスバー全体・ナビゲーションバー・ロック画面を少しずつずらす（Android 標準の常時表示／ロック画面のずらしも有効）
+- **AVR 修復ツール**（アプリ一覧）：すべての修正が動いているかを表示し、よくある不具合（安全装置で止まったゲーム機能、オフのままの画面の設定）を直す。root 不要
 
 リリースごとの変更点は各リリースノートを、イメージに加えた変更の全一覧は [修正内容.md](修正内容.md)（日本語・英語）を見てください。
 
